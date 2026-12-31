@@ -4,7 +4,11 @@ Edge AI meets 3D printing.
 
 **Two specialisations. One working prototype.**
 
-This is a set of 24 entry-level, hands-on courses for engineering and management trainees. In each one, a pair teaches a board to recognise a signal, uses the measurements to shape a part, prints that part and tests the finished prototype. After 20 days the pair has a product story backed by test results and a cost estimate.
+Build a working physical AI prototype in 20 days, starting as a beginner. You and a partner from a different field teach a board to recognise a signal, use your measurements to shape a part, print it, and test what you made.
+
+There are 24 projects to choose from, in robotics, humanoid mechanisms, medical sensor models and disability access. All of them follow the same 20-day plan, so once you know one, you can find your way around the rest.
+
+> **Status:** in development. The curriculum and project briefs are ready to read. The lessons, starter code and CAD files are still being built.
 
 | | |
 |---|---|
@@ -14,9 +18,34 @@ This is a set of 24 entry-level, hands-on courses for engineering and management
 | **Level** | Beginners welcome |
 | **Core equipment** | Arduino VENTUNO Q, HP Victus laptop, filament 3D printer |
 
-The day-by-day plan and all 24 course briefs are in the [curriculum outline](CURRICULUM.md).
+## Start here
 
-## What trainees learn
+**If you're a trainee**
+
+1. Pick a project from [the list below](#choose-a-project) with a partner from a different specialisation.
+2. Read its brief for the kit, the project work and the Day 20 demo target.
+3. Follow the [20-day plan](CURRICULUM.md#the-20-day-plan).
+
+**If you're running the course**
+
+1. Work through [Before day one](#before-day-one).
+2. Read [Safety and limits](#safety-and-limits) with every pair before they build.
+
+**If you're helping to build this repo**
+
+See [How to contribute](#how-to-contribute).
+
+## The 20 days at a glance
+
+| Days | Unit | What the pair does |
+|---|---|---|
+| 1 to 4 | Bring the board to life | Define the task, run the first code and log a sensor sample |
+| 5 to 8 | Teach it to recognise patterns | Record and label data, then build a simple rule and a model |
+| 9 to 12 | Turn readings into dimensions | Compare the two methods, then measure and model the part |
+| 13 to 16 | Print and assemble | Print a test piece, correct the fit, print the part and assemble |
+| 17 to 20 | Test the product idea | Test, record failures, cost it in INR, demonstrate and pitch |
+
+## What you will learn
 
 - Run Python and microcontroller sketches on the VENTUNO Q, and log sensor data on the board.
 - Label data, keep a separate test set, and compare a simple rule with a nearest-neighbour model.
@@ -24,25 +53,15 @@ The day-by-day plan and all 24 course briefs are in the [curriculum outline](CUR
 - Assemble a prototype, test it with missing input, and record where it fails.
 - Cost the parts and print time in INR, and pitch one use.
 
-## What's in this repo
+## Choose a project
 
-| Path | What it holds |
-|---|---|
-| [CURRICULUM.md](CURRICULUM.md) | The shared 20-day plan and all 24 course briefs |
-| [core/](core/) | Lessons and starter code that every project uses |
-| [projects/](projects/) | One folder per project, for its code, data, CAD and results |
-
-The core lessons and project files are still being built.
-
-## Choose a course
-
-Each course has its own build, kit and Day 20 demo target.
+Each project has its own build, kit and Day 20 demo target. Select one to read its brief.
 
 ### Robotics
 
 Start with a mechanism that moves, sorts or inspects.
 
-| Course | Suggested pairing | Printed part |
+| Project | Suggested pairing | Printed part |
 |---|---|---|
 | [R01 Colour sorting robot](CURRICULUM.md#r01-colour-sorting-robot) | Production + Computer Science | Two-way chute |
 | [R02 Line-following cart](CURRICULUM.md#r02-line-following-cart) | Automotive + Electronics | Adjustable sensor bar |
@@ -55,7 +74,7 @@ Start with a mechanism that moves, sorts or inspects.
 
 Explore one human-like capability at a time.
 
-| Course | Suggested pairing | Printed part |
+| Project | Suggested pairing | Printed part |
 |---|---|---|
 | [H01 Expressive robot eyes](CURRICULUM.md#h01-expressive-robot-eyes) | Design Engineering + AI | Linked eye carrier |
 | [H02 Gesture-mirroring hand](CURRICULUM.md#h02-gesture-mirroring-hand) | Mechanical + Computer Science | Hinged finger pair |
@@ -68,7 +87,7 @@ Explore one human-like capability at a time.
 
 Explore sensing for rehabilitation through bench models.
 
-| Course | Suggested pairing | Printed part |
+| Project | Suggested pairing | Printed part |
 |---|---|---|
 | [M01 Grip practice dial](CURRICULUM.md#m01-grip-practice-dial) | Biomedical + Instrumentation | Curved sensor seat |
 | [M02 Joint motion tracker](CURRICULUM.md#m02-joint-motion-tracker) | Physiotherapy Technology + Electronics | Keyed IMU holder |
@@ -81,7 +100,7 @@ Explore sensing for rehabilitation through bench models.
 
 Design for more ways to communicate and control objects.
 
-| Course | Suggested pairing | Printed part |
+| Project | Suggested pairing | Printed part |
 |---|---|---|
 | [A01 Single-switch communicator](CURRICULUM.md#a01-single-switch-communicator) | Computer Science + Product Management | Wide switch paddle |
 | [A02 Visual door chime](CURRICULUM.md#a02-visual-door-chime) | Electrical + IT | Diffusing light hood |
@@ -99,7 +118,7 @@ Code, labelled trials, CAD, the print file, a cost sheet and a demo report.
 1. **Choose a partner** from a different specialisation. One leads the build while the other checks assumptions, records evidence and estimates costs. Switch daily. Both partners code, print and test.
 2. **Preinstall the software:** Python, a starter classifier, CAD and the approved slicer.
 3. **Check the hardware before enrolment:** board image, supported power supply, storage, cooling, USB peripherals, sensor voltage levels and separate actuator power.
-4. **Order the extra kit** listed for the course, with compatible interfaces, power, leads, fasteners and filament.
+4. **Order the extra kit** listed for the project, with compatible interfaces, power, leads, fasteners and filament.
 5. **Schedule shared equipment.** Allow one active pair per board and laptop, and stagger cohorts if there is a single kit. Queue longer supervised prints between sessions, and prepare spare parts for retries.
 
 Board reference: [Arduino VENTUNO Q documentation](https://docs.arduino.cc/hardware/ventuno-q)
@@ -111,3 +130,19 @@ Board reference: [Arduino VENTUNO Q documentation](https://docs.arduino.cc/hardw
 - Use the printer-specific slicer profile and the supervised print queue.
 - Demo targets are learning goals, not product claims. Before any pilot, review failure cases, user feedback, affordability and accessible alternatives.
 - Medical and assistive concepts need appropriate professional review and validation before real use.
+
+## What's in this repo
+
+| Path | What it holds |
+|---|---|
+| [CURRICULUM.md](CURRICULUM.md) | The shared 20-day plan and all 24 course briefs |
+| [core/](core/) | Lessons and starter code that every project uses |
+| [projects/](projects/) | One folder per project, for its code, data, CAD and results |
+
+## How to contribute
+
+1. Pick one project folder in [projects/](projects/), or one unit in [core/](core/).
+2. Put anything that every project needs in `core/`. Put anything specific to one project in its own folder.
+3. Test code on a real board, and prints on a real printer, before you tick the item in the project's checklist.
+4. Record what failed as well as what worked. The misses are part of the lesson.
+5. Keep out anything trainees shouldn't see, such as answer keys, private costs or personal data. It stays in the repo's history even after you delete it.
